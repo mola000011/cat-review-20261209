@@ -1,8 +1,8 @@
 # Your Cat's One-Line Review of Your Life Choices
 
 [![make.fun bounty](https://make.fun/badge/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70.svg)](https://make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
-[![rank](https://make.fun/badge/mola000011/cat-review-20261209/rank.svg)](https://make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
-[![reward](https://make.fun/badge/mola000011/cat-review-20261209/reward.svg)](https://make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
+[![rank](https://make.fun/badge/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70/mola000011/cat-review-20261209/rank.svg)](https://make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
+[![reward](https://make.fun/badge/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70/mola000011/cat-review-20261209/reward.svg)](https://make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
 
 A one-line review of my life choices, written by my cat — landlord,
 failed hunter, and unwilling tenant-keeper in one.
